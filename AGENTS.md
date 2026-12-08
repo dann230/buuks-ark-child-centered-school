@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- School facts (address, phone, maps) live in src/lib/site.ts; unverified info is shown with the Placeholder component — never invent staff, fees or achievements.
+- Photos are generated placeholders imported via src/lib/images.ts so the school can swap files in one place.
+- Enquiries (admission + contact) insert into public.enquiries via server functions in src/lib/enquiries.functions.ts; table is insert-only for anon (no public reads).
